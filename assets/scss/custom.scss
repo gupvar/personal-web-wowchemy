@@ -958,3 +958,114 @@ a.exec-stat-link:hover {
     height: 46px;
   }
 }
+
+// 3-col desktop option for Services & Keynotes expandable cards
+@media (min-width: 992px) {
+  .exec-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// Expandable organization & media chips
+.org-expand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+  margin-top: 1.1rem;
+}
+
+.org-chip {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.org-chip:hover,
+.org-chip[open] {
+  border-color: #0f4c81;
+  box-shadow: 0 6px 16px rgba(15, 76, 129, 0.08);
+}
+
+.dark .org-chip {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.dark .org-chip:hover,
+.dark .org-chip[open] {
+  border-color: #38bdf8;
+}
+
+.org-chip summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 0.85rem;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.org-chip summary::-webkit-details-marker {
+  display: none;
+}
+
+.dark .org-chip summary {
+  color: #f1f5f9;
+}
+
+.org-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.3rem;
+  height: 1.7rem;
+  padding: 0 0.35rem;
+  border-radius: 6px;
+  background: rgba(15, 76, 129, 0.1);
+  color: #0f4c81;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.dark .org-badge {
+  background: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+}
+
+.org-chip p {
+  margin: 0;
+  padding: 0.55rem 0.85rem 0.75rem 0.85rem;
+  border-top: 1px dashed #e2e8f0;
+  font-size: 0.8rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+.dark .org-chip p {
+  border-top-color: #1f2937;
+  color: #cbd5e1;
+}
+
+@media (max-width: 767.98px) {
+  .org-expand-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .org-chip summary {
+    padding: 0.55rem 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .org-badge {
+    min-width: 1.9rem;
+    height: 1.5rem;
+    font-size: 0.6rem;
+  }
+}
