@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varun Gupta, Ph.D. — Supply Chain Advisory, Pricing & Applied AI</title>
+  <meta name="description" content="Supply chain consultant, executive advisor, keynote speaker, and tenured Associate Professor at the University of North Georgia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    /* ================================================================
+       Editorial Executive Design System (No Wowchemy, No Bootstrap)
+       ================================================================ */
+    :root {
+      --bg: #fcfcfa;
+      --surface: #ffffff;
+      --surface-alt: #f5f4f0;
+      --ink: #141413;
+      --ink-soft: #44403c;
+      --muted: #78716c;
+      --line: #e6e4dd;
+      --line-strong: #d4d0c5;
+      --accent: #0f3d5e;
+      --accent-soft: rgba(15, 61, 94, 0.08);
+      --accent-ink: #ffffff;
+      --serif: 'Newsreader', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'IBM Plex Mono', ui-monospace, monospace;
+      --max: 1120px;
+      --radius: 10px;
+      --shadow: 0 12px 36px rgba(20, 20, 19, 0.07);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f1115;
+      --surface: #161920;
+      --surface-alt: #1c2029;
+      --ink: #f4f3ef;
+      --ink-soft: #c7c4bc;
+      --muted: #8b8f99;
+      --line: #272b36;
+      --line-strong: #393f4f;
+      --accent: #6cb4ee;
+      --accent-soft: rgba(108, 180, 238, 0.12);
+      --accent-ink: #0b1117;
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: min(var(--max), 100% - 2.5rem);
+      margin: 0 auto;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ---------------- Header ---------------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      font-size: 0.875rem;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .icon-btn:hover { border-color: var(--ink); }
+
+    /* ---------------- Buttons ---------------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-ghost {
+      border-color: var(--line-strong);
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .btn-ghost:hover { border-color: var(--ink); }
+
+    /* ---------------- Hero ---------------- */
+    .hero {
+      padding: 4.5rem 0 3.2rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2.4rem, 4.6vw, 3.85rem);
+      line-height: 1.07;
+      letter-spacing: -0.025em;
+      margin: 0 0 1.25rem;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-soft);
+      max-width: 56ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .portrait-wrap {
+      position: relative;
+      justify-self: end;
+      width: min(300px, 100%);
+    }
+
+    .portrait {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .portrait-caption {
+      margin-top: 0.7rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* ---------------- Metrics Strip ---------------- */
+    .metrics {
+      margin-top: 3.4rem;
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .metric-val {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .metric-lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    /* ---------------- Sections ---------------- */
+    section {
+      padding: 4.25rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      letter-spacing: -0.02em;
+      margin: 0.35rem 0 0;
+      line-height: 1.12;
+    }
+
+    .sec-sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      max-width: 38ch;
+      margin: 0;
+    }
+
+    /* ---------------- 3-Pillar Advisory Cards ---------------- */
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .pillar {
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pillar:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    .pillar h3 {
+      font-family: var(--serif);
+      font-size: 1.42rem;
+      font-weight: 500;
+      margin: 0.5rem 0 0.5rem;
+      color: var(--ink);
+    }
+
+    .pillar p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .pillar-more {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    /* ---------------- Wordmark Strip (Clickable) ---------------- */
+    .orgs-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.7rem;
+    }
+
+    .org-item {
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.95rem 1rem;
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      cursor: pointer;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .org-item:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .org-item span {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+
+    /* ---------------- Filterable Editorial Rows (Work & Research) ---------------- */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.42rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .work-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .work-row {
+      display: grid;
+      grid-template-columns: 110px 1fr auto;
+      gap: 1.5rem;
+      align-items: center;
+      width: 100%;
+      padding: 1.35rem 0.5rem;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      cursor: pointer;
+      color: inherit;
+      transition: background 0.15s ease, padding-left 0.15s ease;
+    }
+
+    .work-row:hover {
+      background: var(--surface-alt);
+      padding-left: 1rem;
+    }
+
+    .work-title {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+
+    .work-sub {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+    }
+
+    .work-arrow {
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    /* ---------------- Experience Rows with Logos ---------------- */
+    .exp-row {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .exp-row summary {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 56px 1fr auto;
+      gap: 1.2rem;
+      align-items: center;
+      padding: 1.15rem 0.25rem;
+      cursor: pointer;
+    }
+
+    .exp-row summary::-webkit-details-marker { display: none; }
+
+    .exp-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      font-family: var(--serif);
+      font-weight: 600;
+      color: #0f3d5e;
+      font-size: 0.95rem;
+    }
+
+    .exp-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+    .exp-title {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+    }
+
+    .exp-org {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .exp-plus {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .exp-row[open] .exp-plus::after { content: 'Close −'; }
+    .exp-row:not([open]) .exp-plus::after { content: 'Details +'; }
+
+    .exp-body {
+      padding: 0 0 1.25rem 4.7rem;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      max-width: 68ch;
+    }
+
+    .exp-body ul { margin: 0; padding-left: 1.1rem; }
+    .exp-body li { margin-bottom: 0.35rem; }
+
+    /* ---------------- Contact ---------------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .contact-links {
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .contact-link {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+
+    .contact-link:hover { color: var(--accent); }
+
+    form.inq-form {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+
+    label {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.68rem 0.8rem;
+      border-radius: 7px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.92rem;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    #inq-status { font-size: 0.86rem; color: var(--muted); }
+
+    /* ---------------- Footer ---------------- */
+    footer {
+      padding: 2.5rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* ---------------- Modal Drawer ---------------- */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 17, 21, 0.52);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: min(560px, 100%);
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.1rem;
+      right: 1.1rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    #modalEyebrow {
+      padding-right: 2.5rem;
+    }
+
+    .modal h3 {
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      margin: 0.4rem 2rem 0.75rem 0;
+      line-height: 1.18;
+    }
+
+    .modal p, .modal li {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+    }
+
+    .modal ul { padding-left: 1.15rem; }
+
+    .takeaway {
+      margin: 1rem 0;
+      padding: 0.9rem 1rem;
+      border-left: 2px solid var(--accent);
+      background: var(--accent-soft);
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    /* ---------------- Mobile ---------------- */
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .brand { font-size: 1.12rem; }
+      .hero { padding: 2.5rem 0 2rem; }
+      .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .portrait-wrap { justify-self: start; width: 170px; order: -1; }
+      .portrait { aspect-ratio: 1 / 1; border-radius: 50%; }
+      .metrics { grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 2.2rem; }
+      section { padding: 2.75rem 0; }
+      .sec-head { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+      .pillar-grid { grid-template-columns: 1fr; }
+      .orgs-strip { grid-template-columns: repeat(2, 1fr); }
+      .work-row { grid-template-columns: 1fr auto; gap: 0.4rem 1rem; }
+      .work-row .mono { grid-column: 1 / -1; }
+      .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .form-2 { grid-template-columns: 1fr; }
+      .exp-body { padding-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">Varun Gupta<span>, Ph.D.</span></a>
+      <nav class="nav-links">
+        <a href="#advisory">Advisory</a>
+        <a href="#courses">Courses</a>
+        <a href="#work">Work &amp; Research</a>
+        <a href="#experience">Experience</a>
+        <a href="https://taptellplay.com" target="_blank" rel="noopener">TapTellPlay ↗</a>
+        <a href="/uploads/Varun_Gupta_Executive_Bio.pdf" target="_blank">Bio PDF</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle theme">◐</button>
+        <a href="#contact" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">Inquire</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <div class="container hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="mono">Supply Chain · Pricing · Applied AI</span></div>
+          <h1>Turning analytical rigor into <em>resilient</em> supply chains &amp; smarter pricing.</h1>
+          <p class="hero-lead">
+            Advisor, keynote speaker, tenured Associate Professor at the University of North Georgia, and <strong>Owner of Last Mile Learning LLC</strong> (creator of <a href="https://taptellplay.com" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline; text-underline-offset:3px;">TapTellPlay</a>). I help logistics operators, Fortune 500 leaders, and global institutions navigate nearshoring, subscription economics, and practical AI.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Work With Me →</a>
+            <a href="/uploads/Varun_Gupta_Executive_Bio.pdf" target="_blank" class="btn btn-ghost">1-Page Bio (PDF)</a>
+            <a href="https://calendly.com/varunguptaus" target="_blank" class="btn btn-ghost">Book a Call</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="/redesign/avatar.jpg" alt="Varun Gupta, Ph.D." />
+          <div class="portrait-caption">Atlanta Metro, GA · Available for advisory, keynotes &amp; boards</div>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div>
+          <div class="metric-val">HBR 2026</div>
+          <div class="metric-lbl">Executive Case Study</div>
+        </div>
+        <div>
+          <div class="metric-val">20+ Partners</div>
+          <div class="metric-lbl">Advisory Board &amp; Consulting</div>
+        </div>
+        <div>
+          <div class="metric-val">{{ site.Data.scholar.citations | default 900 }}+</div>
+          <div class="metric-lbl"><a href="https://scholar.google.com/citations?user=LWvSetIAAAAJ&hl=en" target="_blank">Google Scholar Citations ↗</a></div>
+        </div>
+        <div>
+          <div class="metric-val">43 Leaders</div>
+          <div class="metric-lbl">SCLA Fortune 500 Track</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ways to Work Together -->
+    <section id="advisory">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="mono">How I Help</span>
+            <h2>Three ways to work together</h2>
+          </div>
+          <p class="sec-sub">Click any pillar to see typical scope, formats, and deliverables.</p>
+        </div>
+
+        <div class="pillar-grid">
+          <button class="pillar" data-modal="pillar-consulting">
+            <div>
+              <span class="mono">01 · Advisory</span>
+              <h3>Consulting &amp; Advisory</h3>
+              <p>Focused engagements on network resilience, nearshoring, subscription pricing audits, and practical AI workflows.</p>
+            </div>
+            <span class="pillar-more">Explore scope →</span>
+          </button>
+          <button class="pillar" data-modal="pillar-keynotes">
+            <div>
+              <span class="mono">02 · Speaking</span>
+              <h3>Keynotes &amp; Workshops</h3>
+              <p>Evidence-backed talks and executive peer-group facilitation for leadership offsites, boards, and global trade forums.</p>
+            </div>
+            <span class="pillar-more">View signature talks →</span>
+          </button>
+          <button class="pillar" data-modal="pillar-partners">
+            <div>
+              <span class="mono">03 · Collaboration</span>
+              <h3>Research &amp; Partnerships</h3>
+              <p>Live-client consulting labs, sponsored research, advisory board roles, and logistics talent pipelines.</p>
+            </div>
+            <span class="pillar-more">See partnership models →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses (Coming Soon + Waitlist) -->
+    <section id="courses">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="mono">Last Mile Learning LLC · Coming Soon</span>
+            <h2>Free &amp; executive courses</h2>
+          </div>
+          <p class="sec-sub">Practical, self-paced programs for supply chain, pricing, and operations professionals — launching soon.</p>
+        </div>
+
+        <div class="pillar-grid" style="margin-bottom:2rem;">
+          <div class="pillar" style="cursor:default;">
+            <div>
+              <span class="mono">Free Mini-Course</span>
+              <h3>AI Workflows for Logistics Teams</h3>
+              <p>Hands-on templates for using Generative AI safely in freight analysis, SOP drafting, and exception triage.</p>
+            </div>
+            <span class="mono" style="color:var(--accent);">Free · Early Access</span>
+          </div>
+          <div class="pillar" style="cursor:default;">
+            <div>
+              <span class="mono">Executive Course</span>
+              <h3>Subscription Pricing &amp; Unit Economics</h3>
+              <p>Frameworks from <em>HBR</em> and <em>Porsche Drive</em> for designing profitable tiers, retention levers, and pricing experiments.</p>
+            </div>
+            <span class="mono" style="color:var(--accent);">Paid · Waitlist Open</span>
+          </div>
+          <div class="pillar" style="cursor:default;">
+            <div>
+              <span class="mono">Applied Workshop</span>
+              <h3>Nearshoring &amp; Risk Modeling</h3>
+              <p>Practical tools to stress-test trade corridors, tariffs, dual-sourcing options, and inventory buffers.</p>
+            </div>
+            <span class="mono" style="color:var(--accent);">Paid · Waitlist Open</span>
+          </div>
+        </div>
+
+        <form id="waitlistForm" action="https://api.web3forms.com/submit" method="POST" style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; padding:1.25rem 1.5rem; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface);">
+          <input type="hidden" name="access_key" value="ab348bb3-7e62-4d5e-9e73-f59b951cb82b" />
+          <input type="hidden" name="from_name" value="varungupta.us Courses Waitlist" />
+          <input type="hidden" name="subject" value="[Course Waitlist] New signup — varungupta.us" />
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+          <div style="flex:1 1 200px;">
+            <strong style="font-family:var(--serif); font-size:1.12rem; display:block;">Join the course waitlist</strong>
+            <span style="font-size:0.82rem; color:var(--muted);">Get notified first + receive free launch lessons.</span>
+          </div>
+          <input name="email" type="email" required placeholder="you@company.com" style="flex:1 1 220px; max-width:300px;" />
+          <button type="submit" class="btn btn-primary" id="wlBtn">Join Waitlist</button>
+          <span id="wlStatus" style="font-size:0.84rem; color:var(--muted); width:100%; display:none;"></span>
+        </form>
+      </div>
+    </section>
+
+    <!-- Organizations Strip -->
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="mono">Selected Engagements</span>
+            <h2>Organizations &amp; media</h2>
+          </div>
+          <p class="sec-sub">Click any organization for a brief summary of the engagement.</p>
+        </div>
+        <div class="orgs-strip" id="orgsStrip"></div>
+      </div>
+    </section>
+
+    <!-- Filterable Selected Work & Research -->
+    <section id="work">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="mono">Selected Work</span>
+            <h2>Research, cases &amp; industry impact</h2>
+          </div>
+          <p class="sec-sub">Click any row for the executive takeaway and full details.</p>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="research">Research &amp; Cases</button>
+          <button class="filter-btn" data-filter="industry">Industry Projects</button>
+          <button class="filter-btn" data-filter="venture">Ventures</button>
+          <button class="filter-btn" data-filter="speaking">Speaking &amp; Media</button>
+        </div>
+
+        <div class="work-list" id="workList"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="mono">Background</span>
+            <h2>Experience</h2>
+          </div>
+          <p class="sec-sub">At a glance — expand any role to view highlights.</p>
+        </div>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo">LM</div>
+            <div>
+              <div class="exp-title">Owner &amp; Founder</div>
+              <div class="exp-org">Last Mile Learning LLC · Creator of TapTellPlay · Present</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li>Built and operate <strong><a href="https://taptellplay.com" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">TapTellPlay.com</a></strong> — an always-free, kid-safe assistive learning platform creating custom visual schedules, AAC tap-to-talk boards, visual stories, Braille (<code>.brf</code>) &amp; CVI sheets, and 2-minute caregiver guides.</li>
+              <li>Supports 107+ ready templates for autism &amp; speech (GLP), Deaf (sign-first), ADHD, and collaborative teacher/therapist sharing.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo">VG</div>
+            <div>
+              <div class="exp-title">Supply Chain Consultant &amp; Executive Advisor</div>
+              <div class="exp-org">Independent · SCLA · Gov. of Panama · Port of Miami · 2014 – Present</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li><strong>SCLA 2026:</strong> Co-facilitated Strategy Track for 43 Fortune 500 leaders (P&amp;G, 3M, Kimberly-Clark, Lenovo, Philips, KraftHeinz).</li>
+              <li><strong>International Expert (2024):</strong> Invited speaker for Government of Panama &amp; panelist at Port of Miami Nearshoring Symposium.</li>
+              <li><strong>Media:</strong> Featured in <em>Global Finance</em> &amp; <em>Container Management</em>.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo"><img src="/redesign/ung.svg" alt="UNG" /></div>
+            <div>
+              <div class="exp-title">Tenured Associate Professor of L-SCM</div>
+              <div class="exp-org">University of North Georgia · Cottrell College · Aug 2022 – Present</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li>Tenured August 2025. Leads the <strong>Syfan Logistics Lab</strong> and co-created the standing paid logistics co-op (BUSA 4906).</li>
+              <li>Founder &amp; Chair, <strong>20+ org L-SCM Industry Advisory Board</strong>; Chair, B.B.A. in L-SCM Task Force (first new major in 20+ years).</li>
+              <li>Lead Faculty Coordinator, Panama Canal Study Abroad Program.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo">HD</div>
+            <div>
+              <div class="exp-title">Courseware Consultant &amp; Subject-Matter Expert</div>
+              <div class="exp-org">Hurix Digital · 2022 – 2023</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li>Paid consulting authoring competency-based assessments and validated logistics curricula (<em>D470</em> &amp; <em>D468</em>).</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo"><img src="/redesign/penn-state.svg" alt="Penn State" /></div>
+            <div>
+              <div class="exp-title">Tenured Associate &amp; Assistant Professor</div>
+              <div class="exp-org">Penn State Behrend · Black School of Business · Aug 2014 – Jun 2022</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li>Led industry projects with <strong>Truck-Lite</strong> and <strong>Eriez Magnetics</strong>.</li>
+              <li>Awards: Scholarship Excellence (2021), Open Lab (2020), Impact on Practice (2019), Early Career Scholarship (2018).</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="exp-row">
+          <summary>
+            <div class="exp-logo"><img src="/redesign/evalueserve.svg" alt="Evalueserve" /></div>
+            <div>
+              <div class="exp-title">Business Analyst — Consumer Goods &amp; Retail</div>
+              <div class="exp-org">Evalueserve · Jul 2007 – Aug 2008</div>
+            </div>
+            <span class="exp-plus"></span>
+          </summary>
+          <div class="exp-body">
+            <ul>
+              <li>Quantitative market analysis, operational modeling, and executive industry reports for global CPG &amp; retail clients.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="border-bottom:none;">
+      <div class="container contact-grid">
+        <div>
+          <span class="mono">Get in Touch</span>
+          <h2 style="font-family:var(--serif); font-size:2.3rem; font-weight:500; margin:0.4rem 0 0.85rem; line-height:1.1;">Start a conversation.</h2>
+          <p style="color:var(--ink-soft); font-size:0.95rem; max-width:40ch;">
+            Available for advisory projects, keynote speaking, executive workshops, media commentary, and board roles.
+          </p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:consulting@varungupta.us"><span>consulting@varungupta.us</span><span class="mono">Advisory ↗</span></a>
+            <a class="contact-link" href="mailto:email@varungupta.us"><span>email@varungupta.us</span><span class="mono">General ↗</span></a>
+            <a class="contact-link" href="https://calendly.com/varunguptaus" target="_blank"><span>Schedule a call</span><span class="mono">Calendly ↗</span></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/drvarungupta" target="_blank"><span>LinkedIn</span><span class="mono">Profile ↗</span></a>
+            <a class="contact-link" href="https://scholar.google.com/citations?user=LWvSetIAAAAJ&hl=en" target="_blank"><span>Google Scholar</span><span class="mono">{{ site.Data.scholar.citations | default 900 }}+ ↗</span></a>
+          </div>
+        </div>
+
+        <form class="inq-form" id="inquiryForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="ab348bb3-7e62-4d5e-9e73-f59b951cb82b" />
+          <input type="hidden" name="from_name" value="varungupta.us Inquiry Form" />
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
+          <div class="form-2">
+            <div>
+              <label for="f-name">Name *</label>
+              <input id="f-name" name="name" required placeholder="Your name" />
+            </div>
+            <div>
+              <label for="f-email">Email *</label>
+              <input id="f-email" name="email" type="email" required placeholder="you@company.com" />
+            </div>
+          </div>
+          <div class="form-2">
+            <div>
+              <label for="f-org">Organization</label>
+              <input id="f-org" name="organization" placeholder="Company or event" />
+            </div>
+            <div>
+              <label for="f-type">Inquiry Type</label>
+              <select id="f-type" name="inquiry_type">
+                <option>Industry Consulting / Advisory</option>
+                <option>Keynote Speaking / Workshop</option>
+                <option>Media / Press Commentary</option>
+                <option>Board / Advisory Role</option>
+                <option>Research Collaboration</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="f-msg">Message *</label>
+            <textarea id="f-msg" name="message" rows="4" required placeholder="Tell me briefly about your project, event, or timeline..."></textarea>
+          </div>
+          <div style="display:flex; align-items:center; gap:1rem; flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary" id="inqBtn">Send Inquiry</button>
+            <span id="inq-status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <div>© 2026 Varun Gupta, Ph.D. · Owner, Last Mile Learning LLC</div>
+    <div><a href="https://taptellplay.com" target="_blank" rel="noopener" style="color:var(--accent);">TapTellPlay.com ↗</a> · Atlanta Metro, GA · <a href="/publication/">Publications</a> · <a href="/post/">Insights</a> · <a href="/event/">Media</a></div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="mono" id="modalEyebrow"></div>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // Theme toggle
+    const root = document.documentElement;
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    });
+
+    // Data
+    const PILLARS = {
+      'pillar-consulting': {
+        eyebrow: '01 · Advisory & Consulting',
+        title: 'Consulting & Executive Advisory',
+        html: `<p>Focused, high-leverage engagements helping executive teams solve operational, pricing, and technology decisions with rigor.</p>
+               <ul>
+                 <li>Supply chain risk, dual-sourcing &amp; nearshoring strategy</li>
+                 <li>Pricing architecture &amp; subscription business model audits</li>
+                 <li>Freight, inventory &amp; distribution network optimization</li>
+                 <li>Practical AI workflows for logistics &amp; procurement teams</li>
+               </ul>
+               <p style="margin-top:1.25rem;"><a href="#contact" class="btn btn-primary" onclick="closeModal()">Discuss a Project →</a></p>`
+      },
+      'pillar-keynotes': {
+        eyebrow: '02 · Speaking & Facilitation',
+        title: 'Signature Keynote Topics',
+        html: `<ul>
+                 <li><strong>Nearshoring &amp; Resilient Trade Corridors</strong> — Lessons from the Red Sea crisis, Mexico, and the Panama Canal.</li>
+                 <li><strong>Is Your Subscription Model Working?</strong> — Insights from <em>Harvard Business Review</em> and <em>Porsche Drive</em>.</li>
+                 <li><strong>Practical AI for Logistics &amp; Freight</strong> — Moving from hype to ROI across planning, TMS, and cybersecurity.</li>
+               </ul>
+               <p>Also available for executive peer-group facilitation (SCLA model) and custom half-day leadership workshops.</p>
+               <p style="margin-top:1.25rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                 <a href="/uploads/Varun_Gupta_Executive_Bio.pdf" target="_blank" class="btn btn-ghost">1-Page Bio (PDF)</a>
+                 <a href="#contact" class="btn btn-primary" onclick="closeModal()">Inquire About Dates →</a>
+               </p>`
+      },
+      'pillar-partners': {
+        eyebrow: '03 · Collaboration',
+        title: 'Research & Talent Partnerships',
+        html: `<p>Long-term corporate collaborations connecting applied analytics, funded research, and workforce development.</p>
+               <ul>
+                 <li>Sponsored live-client consulting labs (e.g., SAIA, Truck-Lite, Eriez)</li>
+                 <li>L-SCM Industry Advisory Board &amp; paid co-op pipelines</li>
+                 <li>Joint grant proposals (e.g., NSA cybersecurity grant)</li>
+                 <li>Board advisory &amp; competency-based curriculum consulting</li>
+               </ul>
+               <p style="margin-top:1.25rem;"><a href="#contact" class="btn btn-primary" onclick="closeModal()">Explore a Partnership →</a></p>`
+      }
+    };
+
+    const ORGS = [
+      { name: 'Harvard Business Review', tag: 'Case', url: 'https://store.hbr.org/', urlLabel: 'HBR Store ↗', detail: 'Executive case study (Sept–Oct 2026): "Is Our Subscription Program Really Working?" analyzing subscription unit economics, brand exclusivity, and retention.' },
+      { name: 'SCLA Executive Forum', tag: 'F500', url: 'https://www.sclasupplychain.com', urlLabel: 'Visit SCLA ↗', detail: 'Co-facilitated the Supply Chain Strategy Track for 43 senior executives from P&G, 3M, Kimberly-Clark, Lenovo, Philips, KraftHeinz, and Georgia Pacific (2026).' },
+      { name: 'Government of Panama', tag: 'Invited', url: 'https://faculty.ung.edu/vgupta/', urlLabel: 'UNG Profile ↗', detail: 'Invited international expert speaker on sustainability, global supply chains, and nearshoring (Panama City, 2024). Leads UNG Panama Canal Study Abroad.' },
+      { name: 'Port of Miami', tag: 'Panel', url: 'https://www.miamidade.gov/portmiami/', urlLabel: 'Port of Miami ↗', detail: 'Invited panelist at the Western Hemisphere Nearshoring Symposium hosted with Miami-Dade County International Trade Consortium (2024).' },
+      { name: 'SAIA LTL Freight', tag: 'Client', url: 'https://www.saia.com/', urlLabel: 'Visit SAIA ↗', detail: 'Ongoing live-client student consulting partnership and L-SCM Industry Advisory Board partner (2025–Present).' },
+      { name: 'Syfan Logistics', tag: 'Lab', url: 'https://www.syfanlogistics.com/', urlLabel: 'Visit Syfan ↗', detail: 'Leads the Syfan Logistics Lab, paid corporate co-op pipeline (BUSA 4906), and joint UNG–Syfan–McLeod podcast series.' },
+      { name: 'Truck-Lite', tag: 'Analytics', url: 'https://www.truck-lite.com/', urlLabel: 'Visit Truck-Lite ↗', detail: 'Faculty lead on Road Ready cargo sensing and trailer telematics analytics project (2021–2022).' },
+      { name: 'Global Finance', tag: 'Media', url: 'https://gfmag.com/', urlLabel: 'Global Finance ↗', detail: 'Featured expert commentary on global nearshoring trends and trade corridor resilience (2024).' },
+      { name: 'TapTellPlay', tag: 'Venture', url: 'https://taptellplay.com', urlLabel: 'Visit taptellplay.com ↗', detail: 'Always-free, kid-safe assistive learning platform created under Last Mile Learning LLC — custom visual schedules, AAC boards, Braille (.brf) & CVI supports.' },
+    ];
+
+    const WORK = [
+      { cat: 'research', year: '2026 · HBR', title: 'Is Our Subscription Program Really Working?', sub: 'Harvard Business Review · Executive Case Study', url: 'https://store.hbr.org/', urlLabel: 'View on HBR Store ↗', takeaway: 'A practical scorecard for leaders to diagnose whether subscription offerings drive profitable retention — or silently erode core margins.', detail: 'Co-authored with X. Zhang, V. Griffiths, and J. Li (Sept–Oct 2026). Equips commercial and operations leaders to evaluate unit economics, cannibalization, and fleet/service utilization.' },
+      { cat: 'speaking', year: '2026 · SCLA', title: 'Executive Strategy Track Facilitator', sub: 'SCLA 20th Annual Forum · 43 Fortune 500 Leaders', url: 'https://www.sclasupplychain.com', urlLabel: 'Visit SCLA ↗', takeaway: 'Facilitated peer-exchange strategy sessions spanning P&G, 3M, Kimberly-Clark, Lenovo, Philips, KraftHeinz, and Georgia Pacific.', detail: 'Co-facilitated the Supply Chain Management Strategy Peer Group in Palm Harbor, FL.' },
+      { cat: 'research', year: '2025 · TRE', title: 'Telehealth Platform Revenue-Sharing Contracts', sub: 'Transportation Research Part E, 193, 103864 (ABDC A*)', url: 'https://doi.org/10.1016/j.tre.2024.103864', urlLabel: 'Read Paper (DOI) ↗', takeaway: 'Matching revenue-sharing contract terms to payer reimbursement rules protects platform margins and expands capacity.', detail: 'Co-authored with X. Zhang, S. Perera, J.-J. Wang, and T. Cai (DOI: 10.1016/j.tre.2024.103864).' },
+      { cat: 'research', year: '2025 · Ivey', title: 'Porsche Drive (A & B): Subscriptions & Pricing', sub: 'Ivey Publishing · DSI 1st Prize & INFORMS Finalist', url: 'https://www.iveypublishing.ca/', urlLabel: 'Ivey Publishing ↗', takeaway: 'Flexible mobility subscriptions win loyalty only when pricing tiers, fleet mix, and operational turn-costs stay tightly aligned.', detail: 'Award-winning two-part case series examining Porsche Drive’s U.S. vehicle subscription model and pricing analytics.' },
+      { cat: 'industry', year: '2025 · Live', title: 'SAIA LTL Freight Consulting Partnership', sub: 'Live-Client Freight & Analytics Engagement', url: 'https://www.saia.com/', urlLabel: 'Visit SAIA ↗', takeaway: 'Student consulting teams tackle real LTL routing, service, and analytics challenges using McLeod TMS, Tableau, and AI.', detail: 'Ongoing industry partnership embedded directly into MGMT 4650 Logistics Management & Analysis.' },
+      { cat: 'research', year: '2024 · IISE', title: 'Reinventing Material Planning with Perfect Planner', sub: 'IISE Annual Conference & Expo Proceedings · 2nd Prize', url: 'https://www.iise.org/', urlLabel: 'Visit IISE ↗', takeaway: 'Automating material planning cuts manual firefighting, improves fill rates, and frees procurement teams for strategic supplier work.', detail: 'Honored with the 2024 IISE Operational Excellence Division Best Practice Award (2nd Prize). Co-authored with T. Beil, E. Danielov, and A. Hassan.' },
+      { cat: 'speaking', year: '2024 · Gov', title: 'Government of Panama International Symposium', sub: 'Invited Expert Speaker · Panama City, Panama', url: 'https://faculty.ung.edu/vgupta/', urlLabel: 'More on UNG Page ↗', takeaway: 'Positioned the Panama Canal corridor as a resilient, sustainable nearshoring hub for Western Hemisphere trade.', detail: 'International Symposium on Country Brand, Sustainability, and Nearshoring — followed by leading UNG’s Panama Study Abroad Program.' },
+      { cat: 'industry', year: '2024 · NSA', title: 'Logistics & Cybersecurity Resiliency Grant', sub: '$22,500 National Security Agency Funded Research', url: 'https://scholar.google.com/citations?user=LWvSetIAAAAJ&hl=en', urlLabel: 'Google Scholar ↗', takeaway: 'Developing public-private partnership models to protect freight and warehouse networks against cyber threats.', detail: 'Cross-disciplinary L-SCM and Computer Science initiative complemented by a $3,000 CustomGPT.ai grant.' },
+      { cat: 'venture', year: 'Venture · Free', title: 'TapTellPlay — Assistive Learning Platform', sub: 'Last Mile Learning LLC · Visual Schedules, AAC & Braille', url: 'https://taptellplay.com', urlLabel: 'Visit TapTellPlay.com ↗', takeaway: 'Always-free, kid-safe AI tools helping families, therapists, and educators build personalized talking boards, visual stories, and Braille (.brf) sheets in under a minute.', detail: 'Features 107+ ready templates, natural adult/child voices, 2-minute caregiver guides, Deaf (sign-first), Autism/GLP, CVI & ADHD supports, and private nickname-only sharing.' },
+    ];
+
+    // Render Orgs
+    const orgsEl = document.getElementById('orgsStrip');
+    ORGS.forEach(o => {
+      const btn = document.createElement('button');
+      btn.className = 'org-item';
+      btn.innerHTML = `<strong>${o.name}</strong><span>${o.tag}</span>`;
+      const linkHtml = o.url ? `<p style="margin-top:1.1rem;"><a href="${o.url}" target="_blank" rel="noopener" class="btn btn-primary">${o.urlLabel}</a></p>` : '';
+      btn.onclick = () => openModal(`Engagement · ${o.tag}`, o.name, `<p>${o.detail}</p>${linkHtml}`);
+      orgsEl.appendChild(btn);
+    });
+
+    // Render Work
+    const workEl = document.getElementById('workList');
+    function renderWork(filter = 'all') {
+      workEl.innerHTML = '';
+      WORK.filter(w => filter === 'all' || w.cat === filter).forEach(w => {
+        const btn = document.createElement('button');
+        btn.className = 'work-row';
+        btn.innerHTML = `
+          <span class="mono">${w.year}</span>
+          <div>
+            <div class="work-title">${w.title}</div>
+            <div class="work-sub">${w.sub}</div>
+          </div>
+          <span class="work-arrow">→</span>`;
+        const linkHtml = w.url ? `<p style="margin-top:1.1rem;"><a href="${w.url}" target="_blank" rel="noopener" class="btn btn-primary">${w.urlLabel}</a></p>` : '';
+        btn.onclick = () => openModal(w.year, w.title, `
+          <p class="mono" style="margin-bottom:0.75rem;">${w.sub}</p>
+          <div class="takeaway"><strong>Executive Takeaway:</strong> ${w.takeaway}</div>
+          <p>${w.detail}</p>${linkHtml}
+        `);
+        workEl.appendChild(btn);
+      });
+    }
+    renderWork();
+
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        renderWork(b.dataset.filter);
+      });
+    });
+
+    // Pillars
+    document.querySelectorAll('[data-modal]').forEach(el => {
+      el.addEventListener('click', () => {
+        const d = PILLARS[el.dataset.modal];
+        openModal(d.eyebrow, d.title, d.html);
+      });
+    });
+
+    // Modal logic
+    const backdrop = document.getElementById('modalBackdrop');
+    function openModal(eyebrow, title, html) {
+      document.getElementById('modalEyebrow').textContent = eyebrow;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalBody').innerHTML = html;
+      backdrop.classList.add('open');
+    }
+    function closeModal() { backdrop.classList.remove('open'); }
+    document.getElementById('modalClose').onclick = closeModal;
+    backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // Waitlist form submission
+    document.getElementById('waitlistForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = document.getElementById('wlBtn');
+      const status = document.getElementById('wlStatus');
+      btn.disabled = true; btn.textContent = 'Joining…'; status.style.display = 'inline'; status.textContent = '';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(e.target)
+        });
+        const data = await res.json();
+        if (res.ok && data.success) {
+          status.textContent = '✓ You are on the waitlist! We will email you when courses open.';
+          status.style.color = '#15803d';
+          e.target.reset();
+        } else {
+          status.textContent = data.message || 'Could not join right now. Please try again.';
+        }
+      } catch {
+        status.textContent = 'Network error. Please try again later.';
+      } finally {
+        btn.disabled = false; btn.textContent = 'Join Waitlist';
+      }
+    });
+
+    // Web3Forms submission
+    document.getElementById('inquiryForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = document.getElementById('inqBtn');
+      const status = document.getElementById('inq-status');
+      btn.disabled = true; btn.textContent = 'Sending…'; status.textContent = '';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(e.target)
+        });
+        const data = await res.json();
+        if (res.ok && data.success) {
+          status.textContent = '✓ Inquiry sent — thank you!';
+          status.style.color = '#15803d';
+          e.target.reset();
+        } else {
+          status.textContent = data.message || 'Could not send. Email consulting@varungupta.us.';
+        }
+      } catch {
+        status.textContent = 'Network error. Email consulting@varungupta.us directly.';
+      } finally {
+        btn.disabled = false; btn.textContent = 'Send Inquiry';
+      }
+    });
+  </script>
+</body>
+</html>
+
