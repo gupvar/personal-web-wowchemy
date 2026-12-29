@@ -72,11 +72,11 @@ async function handleInquirySubmit(e) {
       form.reset();
     } else {
       status.style.color = '#dc2626';
-      status.textContent = data.message || 'Could not send inquiry. Please email dr.varun.gupta@outlook.com directly.';
+      status.textContent = data.message || 'Could not send inquiry. Please email consulting@varungupta.us directly.';
     }
   } catch (err) {
     status.style.color = '#dc2626';
-    status.textContent = 'Network error. Please try again or email dr.varun.gupta@outlook.com directly.';
+    status.textContent = 'Network error. Please try again or email consulting@varungupta.us directly.';
   } finally {
     btn.disabled = false;
     btn.textContent = 'Send Inquiry';

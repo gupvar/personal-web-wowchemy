@@ -7,7 +7,7 @@ subtitle: Consulting, executive workshops, keynote speaking, media commentary, a
 
 content:
   autolink: true
-  email: dr.varun.gupta@outlook.com
+  email: email@varungupta.us
   address:
     city: Atlanta Metro
     region: Georgia
@@ -15,6 +15,10 @@ content:
     country_code: US
   appointment_url: 'https://calendly.com/varunguptaus'
   contact_links:
+    - icon: briefcase
+      icon_pack: fas
+      name: Consulting (consulting@varungupta.us)
+      link: 'mailto:consulting@varungupta.us'
     - icon: linkedin
       icon_pack: fab
       name: Connect on LinkedIn
