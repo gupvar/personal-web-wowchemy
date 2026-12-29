@@ -284,3 +284,310 @@ a.exec-stat-link:hover {
 .dark .site-footer {
   border-top-color: #1f2937;
 }
+
+// Executive inquiry form
+.exec-inquiry-form {
+  margin-top: 1.5rem;
+  padding: 1.4rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.dark .exec-inquiry-form {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.exec-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+}
+
+.exec-form-field {
+  margin-bottom: 0.9rem;
+}
+
+.exec-form-field label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 0.3rem;
+}
+
+.dark .exec-form-field label {
+  color: #cbd5e1;
+}
+
+.exec-form-field input,
+.exec-form-field select,
+.exec-form-field textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.93rem;
+  color: #0f172a;
+  background: #f8fafc;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dark .exec-form-field input,
+.dark .exec-form-field select,
+.dark .exec-form-field textarea {
+  background: #0b1120;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.exec-form-field input:focus,
+.exec-form-field select:focus,
+.exec-form-field textarea:focus {
+  outline: none;
+  border-color: #0f4c81;
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+}
+
+.dark .exec-form-field input:focus,
+.dark .exec-form-field select:focus,
+.dark .exec-form-field textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.exec-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.exec-submit-btn {
+  background-color: #0f4c81;
+  border-color: #0f4c81;
+  border-radius: 8px;
+  padding: 0.55rem 1.35rem;
+  font-weight: 600;
+}
+
+.exec-submit-btn:hover {
+  background-color: #0b3a63;
+  border-color: #0b3a63;
+}
+
+.dark .exec-submit-btn {
+  background-color: #38bdf8;
+  border-color: #38bdf8;
+  color: #0f172a;
+}
+
+.exec-form-status {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.dark .exec-form-status {
+  color: #94a3b8;
+}
+
+// Ways to Work Together (3 executive pillars)
+.exec-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.exec-pillar-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.exec-pillar-card:hover {
+  transform: translateY(-3px);
+  border-color: #0f4c81;
+  box-shadow: 0 12px 28px rgba(15, 76, 129, 0.1);
+}
+
+.dark .exec-pillar-card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.dark .exec-pillar-card:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+.exec-pillar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 10px;
+  background: rgba(15, 76, 129, 0.1);
+  color: #0f4c81;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.dark .exec-pillar-icon {
+  background: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+}
+
+.exec-pillar-card h3 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 1.18rem;
+  margin: 0 0 0.55rem 0;
+  color: #0f172a;
+}
+
+.dark .exec-pillar-card h3 {
+  color: #f8fafc;
+}
+
+.exec-pillar-card p {
+  font-size: 0.92rem;
+  color: #475569;
+  margin-bottom: 0.75rem;
+}
+
+.dark .exec-pillar-card p {
+  color: #cbd5e1;
+}
+
+.exec-pillar-card ul {
+  padding-left: 1.15rem;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+  color: #334155;
+  flex-grow: 1;
+}
+
+.dark .exec-pillar-card ul {
+  color: #cbd5e1;
+}
+
+.exec-pillar-card ul li {
+  margin-bottom: 0.3rem;
+}
+
+.exec-pillar-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0f4c81;
+  text-decoration: none;
+}
+
+.exec-pillar-link:hover {
+  text-decoration: underline;
+}
+
+.dark .exec-pillar-link {
+  color: #38bdf8;
+}
+
+// Signature Keynote Topics
+.exec-keynotes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.exec-keynote-card {
+  padding: 1.45rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exec-keynote-card:hover {
+  transform: translateY(-2px);
+  border-color: #0f4c81;
+  box-shadow: 0 10px 24px rgba(15, 76, 129, 0.08);
+}
+
+.dark .exec-keynote-card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.dark .exec-keynote-card:hover {
+  border-color: #38bdf8;
+}
+
+.exec-keynote-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.22rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(15, 76, 129, 0.1);
+  color: #0f4c81;
+  margin-bottom: 0.75rem;
+}
+
+.dark .exec-keynote-badge {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+}
+
+.exec-keynote-card h3 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 1.12rem;
+  margin: 0 0 0.55rem 0;
+  color: #0f172a;
+}
+
+.dark .exec-keynote-card h3 {
+  color: #f8fafc;
+}
+
+.exec-keynote-card p {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 0.65rem;
+}
+
+.dark .exec-keynote-card p {
+  color: #cbd5e1;
+}
+
+.exec-keynote-audience {
+  font-size: 0.82rem !important;
+  color: #64748b !important;
+  margin-bottom: 0 !important;
+  padding-top: 0.6rem;
+  border-top: 1px dashed #cbd5e1;
+}
+
+.dark .exec-keynote-audience {
+  color: #94a3b8 !important;
+  border-top-color: #334155;
+}
+
+.exec-keynote-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.75rem;
+}

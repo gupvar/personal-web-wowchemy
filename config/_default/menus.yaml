@@ -1,33 +1,28 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
-
 main:
   - name: Home
     url: '#about'
     weight: 10
+  - name: Services
+    url: '#services'
+    weight: 15
   - name: Experience
     url: '#experience'
     weight: 20
-  - name: Industry Projects
+  - name: Projects
     url: '#projects'
     weight: 30
-  - name: Highlights
-    url: '#accomplishments'
-    weight: 35
-  - name: Insights
-    url: '#posts'
-    weight: 40
   - name: Research
     url: '#publications'
+    weight: 40
+  - name: Keynotes
+    url: '#keynotes'
     weight: 50
-  - name: Speaking & Media
+  - name: Media
     url: '#talks'
     weight: 60
+  - name: Bio PDF
+    url: 'uploads/Varun_Gupta_Executive_Bio.pdf'
+    weight: 65
   - name: Contact
     url: '#contact'
     weight: 70
-  - name: Faculty Page
-    url: 'https://faculty.ung.edu/vgupta/'
-    weight: 80

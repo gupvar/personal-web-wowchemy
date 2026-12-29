@@ -13,10 +13,13 @@ publication_types:
 publication: '*Transportation Research Part E: Logistics and Transportation Review*, 195, 103890'
 publication_short: '*Transportation Research Part E* (ABDC A*)'
 abstract: 'Analyzes revenue-sharing contract design for coordinating telehealth platforms under differing payer reimbursement mechanisms, highlighting operational and financial levers for platform profitability.'
-summary: 'Published in Transportation Research Part E (ABDC A*, Impact Factor 10.1).'
+summary: '**Executive Takeaway:** Matching revenue-sharing contract terms to payer reimbursement rules protects platform margins and expands capacity across service networks.'
 tags:
   - Supply Chain
   - Contracting
   - Healthcare
 featured: true
 ---
+
+### Executive Takeaway
+For healthcare and digital service platforms, **one-size-fits-all revenue sharing leaves money on the table**. This *Transportation Research Part E* (ABDC A*) study shows how contract terms should adapt to fee-for-service vs. capitated reimbursement environments to align incentives between providers, platforms, and payers.

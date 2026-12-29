@@ -1,0 +1,121 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.28in,bottom=0.28in,left=0.45in,right=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{tikz}
+
+\definecolor{navy}{HTML}{0F4C81}
+\definecolor{slate}{HTML}{334155}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{bglight}{HTML}{F8FAFC}
+\definecolor{border}{HTML}{CBD5E1}
+
+\hypersetup{colorlinks=true, urlcolor=navy, linkcolor=navy}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\newcommand{\sechead}[1]{%
+  \vspace{3pt}%
+  {\color{navy}\normalsize\textbf{#1}}\par
+  \vspace{-5pt}{\color{navy}\rule{\textwidth}{0.8pt}}\par
+  \vspace{1.5pt}%
+}
+
+\begin{document}
+\small
+\linespread{0.95}\selectfont
+
+% Header Banner
+\begin{minipage}[c]{0.95in}
+  \includegraphics[width=0.9in]{../content/authors/admin/avatar.jpg}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{\dimexpr\textwidth-1.08in\relax}
+  {\fontsize{20}{22}\selectfont\bfseries\color{navy} Varun Gupta, Ph.D.}\\[3pt]
+  {\normalsize\bfseries\color{slate} Supply Chain Consultant, Executive Advisor \& Keynote Speaker}\\[2pt]
+  {\small\color{muted} Tenured Associate Professor of Logistics \& Supply Chain Management, University of North Georgia}\\[3pt]
+  {\footnotesize\color{slate}
+    \href{https://varungupta.us}{varungupta.us} \;\textbar\;
+    \href{mailto:dr.varun.gupta@outlook.com}{dr.varun.gupta@outlook.com} \;\textbar\;
+    \href{https://www.linkedin.com/in/drvarungupta}{linkedin.com/in/drvarungupta} \;\textbar\;
+    \href{https://calendly.com/varunguptaus}{calendly.com/varunguptaus}
+  }
+\end{minipage}
+
+\vspace{5pt}
+
+% Stat Strip
+\begin{center}
+\setlength{\fboxsep}{6pt}
+\begin{tabularx}{\textwidth}{@{} *{4}{>{\centering\arraybackslash}X} @{}}
+  \fcolorbox{border}{bglight}{\parbox{0.92\linewidth}{\centering\textbf{\color{navy}HBR 2026}\\[-1pt]{\scriptsize Executive Case Study}}} &
+  \fcolorbox{border}{bglight}{\parbox{0.92\linewidth}{\centering\textbf{\color{navy}20+ Partners}\\[-1pt]{\scriptsize Advisory Board \& Consulting}}} &
+  \fcolorbox{border}{bglight}{\parbox{0.92\linewidth}{\centering\textbf{\color{navy}870+ Citations}\\[-1pt]{\scriptsize 75 Contributions $\cdot$ h-index 12}}} &
+  \fcolorbox{border}{bglight}{\parbox{0.92\linewidth}{\centering\textbf{\color{navy}43 F500 Leaders}\\[-1pt]{\scriptsize SCLA Strategy Track Facilitator}}}
+\end{tabularx}
+\end{center}
+
+\sechead{Executive Biography}
+Dr.\ Varun Gupta is a supply chain consultant, executive advisor, keynote speaker, and tenured Associate Professor of Logistics \& Supply Chain Management at the Mike Cottrell College of Business, University of North Georgia (UNG). With more than a decade bridging rigorous quantitative modeling and enterprise execution, he helps executives, logistics operators, and global organizations solve complex challenges in \textbf{network resilience, nearshoring, subscription pricing, and applied AI in logistics}.
+
+Dr.\ Gupta leads the \textbf{Syfan Logistics Lab}, founded and chairs a \textbf{20+ organization Industry Advisory Board} (including Syfan Logistics, SAIA LTL Freight, Kubota Manufacturing, Agile Cold Storage, UPS, Georgia Ports Authority, and Georgia Tech), and chairs the task force launching UNG's first new undergraduate major in over 20 years. He regularly facilitates executive strategy forums, advises on live-client freight and analytics initiatives, and provides international commentary on global trade and nearshoring.
+
+\begin{tabularx}{\textwidth}{@{} p{0.48\textwidth} @{\hspace{0.04\textwidth}} p{0.48\textwidth} @{}}
+  {\color{navy}\normalsize\textbf{Signature Keynote Topics}}\par
+  \vspace{-4pt}{\color{navy}\rule{0.48\textwidth}{0.8pt}}\par
+  \vspace{2pt}
+  \begin{itemize}[leftmargin=1.1em, itemsep=2pt, topsep=0pt]
+    \item \textbf{Nearshoring \& Resilient Trade Corridors:} Lessons from the Red Sea crisis, Mexico, and the Panama Canal on tariffs, chokepoints, and dual-sourcing strategy.
+    \item \textbf{Is Your Subscription Model Working?} Practical pricing, unit-economics, and retention frameworks drawn from \textit{Harvard Business Review} and \textit{Porsche Drive}.
+    \item \textbf{Practical AI for Logistics \& Freight:} Moving past hype to ROI across material planning, TMS analytics, cybersecurity, and human-in-the-loop workflows.
+  \end{itemize}
+  &
+  {\color{navy}\normalsize\textbf{Advisory \& Consulting Focus}}\par
+  \vspace{-4pt}{\color{navy}\rule{0.48\textwidth}{0.8pt}}\par
+  \vspace{2pt}
+  \begin{itemize}[leftmargin=1.1em, itemsep=2pt, topsep=0pt]
+    \item Supply chain risk, disruption modeling \& nearshoring
+    \item Pricing architecture \& subscription business audits
+    \item Freight, inventory \& network optimization (Excel, R, Python, CPLEX)
+    \item Executive peer-group facilitation \& custom workshops
+    \item Applied logistics AI \& TMS analytics (McLeod TMS, Tableau)
+    \item Live-client consulting labs \& industry advisory boards
+  \end{itemize}
+\end{tabularx}
+
+\sechead{Selected Industry, Executive \& International Engagements}
+\begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, topsep=0pt]
+  \item \textbf{SCLA 20th Annual Executive Business Forum (2026):} Co-facilitated the \textit{Supply Chain Strategy Track} for 43 senior executives from Fortune 500 enterprises (P\&G, 3M, Kimberly-Clark, Lenovo, Philips, KraftHeinz, Georgia Pacific).
+  \item \textbf{Government of Panama International Symposium (2024):} Invited international expert speaker on sustainability, global supply chain management, and nearshoring (Panama City, Panama). Leads UNG's Panama Canal Study Abroad Program.
+  \item \textbf{Port of Miami Nearshoring Symposium (2024):} Invited panelist on Mexico trade corridors and Western Hemisphere supply chain resilience (\textit{Miami-Dade County ITC}).
+  \item \textbf{Live-Client Consulting \& Industry Partners:} SAIA LTL Freight, Syfan Logistics, Truck-Lite (\textit{Road Ready} cargo sensing analytics), Hurix Digital (paid SME), Eriez Magnetics, and Erie Regional Chamber.
+  \item \textbf{Global Media Commentary:} Interviewed by \textit{Global Finance Magazine} and \textit{Container Management Magazine}; Keynote at ASCM Atlanta (2024); University Round Table Panelist at McLeod Software User Conference (Denver, 2025).
+\end{itemize}
+
+\sechead{Selected Publications, Awards \& Competitive Grants}
+\begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, topsep=0pt]
+  \item \textbf{\textit{Harvard Business Review} (Sept--Oct 2026):} ``Is Our Subscription Program Really Working?'' (Executive Case Study).
+  \item \textbf{\textit{Transportation Research Part E} (2025, ABDC A*):} Revenue-sharing contracts for telehealth platforms.
+  \item \textbf{2024 IISE Operational Excellence Best Practice Award (2nd Prize):} \textit{Perfect Planner} (\textit{IISE Transactions}, ABDC A).
+  \item \textbf{2024 DSI Case Competition (1st Prize) \& INFORMS Finalist:} \textit{Porsche Drive (A \& B)} case series (\textit{Ivey Publishing}).
+  \item \textbf{Grants (\$25,500+):} \$22,500 \textbf{National Security Agency (NSA)} logistics cybersecurity grant \& \$3,000 CustomGPT.ai AI grant.
+  \item \textbf{Earlier Premier Work:} \textit{Omega}, \textit{EJOR}, \textit{IJPE}, \textit{IJPR}, \textit{Production \& Operations Management}, and \textit{Elsevier Encyclopedia of OM}.
+\end{itemize}
+
+\sechead{Education \& Certifications}
+\textbf{Ph.D. in Operations Management}, \textbf{M.S. in Supply Chain Management} (\textit{Scholar of Distinction}), and \textbf{M.B.A.} (\textit{Scholar of Distinction}) --- The University of Texas at Dallas, Naveen Jindal School of Management. \textbf{B.Tech., Materials Science Engineering} --- Indian Institute of Technology Kanpur (IITK).\\[2pt]
+\textbf{Certifications:} Harvard Business Publishing \textit{Teaching with Cases} (2025) $\cdot$ McLeod TMS Certified (2022) $\cdot$ Tableau Desktop Specialist (2020).
+
+\vspace{2pt}
+\begin{center}
+  {\footnotesize\color{muted}For consulting, keynote speaking, workshops, media commentary, or board inquiries: \href{mailto:dr.varun.gupta@outlook.com}{dr.varun.gupta@outlook.com} \;\textbar\; \href{https://varungupta.us/#contact}{varungupta.us/\#contact} \;\textbar\; Atlanta Metro, GA}
+\end{center}
+
+\end{document}

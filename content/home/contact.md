@@ -2,15 +2,14 @@
 widget: contact
 headless: true
 weight: 130
-title: Contact
-subtitle: Industry consulting, speaking, executive workshops, and research collaborations.
+title: Contact & Inquiries
+subtitle: Consulting, executive workshops, keynote speaking, media commentary, and research collaborations.
 
 content:
   autolink: true
   email: dr.varun.gupta@outlook.com
-  phone: (706) 867-4590
   address:
-    city: Atlanta Metro / Dahlonega
+    city: Atlanta Metro
     region: Georgia
     country: United States
     country_code: US
@@ -22,7 +21,7 @@ content:
       link: 'https://www.linkedin.com/in/drvarungupta/'
     - icon: envelope
       icon_pack: fas
-      name: University Email (varun.gupta@ung.edu)
+      name: Academic Email (varun.gupta@ung.edu)
       link: 'mailto:varun.gupta@ung.edu'
     - icon: university
       icon_pack: fas
@@ -36,3 +35,5 @@ content:
 design:
   columns: '2'
 ---
+
+{{< inquiry_form email="dr.varun.gupta@outlook.com" >}}

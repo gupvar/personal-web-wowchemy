@@ -67,3 +67,12 @@ At the **University of North Georgia** (Mike Cottrell College of Business), I se
     <div class="exec-stat-label">Invited Expert &amp; F500 Facilitator</div>
   </div>
 </div>
+
+<p style="margin-top: 1.1rem;">
+  <a href="/uploads/Varun_Gupta_Executive_Bio.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm mr-2">
+    <i class="fas fa-file-pdf mr-1"></i> Executive &amp; Speaker Bio (PDF)
+  </a>
+  <a href="#contact" class="btn btn-primary btn-sm exec-submit-btn">
+    Book a Call or Inquire
+  </a>
+</p>

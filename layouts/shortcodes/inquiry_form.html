@@ -1,0 +1,63 @@
+{{- $email := .Get "email" | default "dr.varun.gupta@outlook.com" -}}
+<form id="inquiry-form" class="exec-inquiry-form" data-email="{{ $email }}" onsubmit="return handleInquirySubmit(event);">
+  <div class="exec-form-row">
+    <div class="exec-form-field">
+      <label for="inq-name">Name *</label>
+      <input id="inq-name" name="name" type="text" required placeholder="Your name" />
+    </div>
+    <div class="exec-form-field">
+      <label for="inq-email">Email *</label>
+      <input id="inq-email" name="email" type="email" required placeholder="you@company.com" />
+    </div>
+  </div>
+  <div class="exec-form-row">
+    <div class="exec-form-field">
+      <label for="inq-org">Organization</label>
+      <input id="inq-org" name="organization" type="text" placeholder="Company, conference, or institution" />
+    </div>
+    <div class="exec-form-field">
+      <label for="inq-type">Inquiry Type *</label>
+      <select id="inq-type" name="type" required>
+        <option value="Industry Consulting / Advisory">Industry Consulting / Advisory</option>
+        <option value="Keynote Speaking / Executive Workshop">Keynote Speaking / Executive Workshop</option>
+        <option value="Media / Press Commentary">Media / Press Commentary</option>
+        <option value="Board / Advisory Role">Board / Advisory Role</option>
+        <option value="Research Collaboration">Research Collaboration</option>
+      </select>
+    </div>
+  </div>
+  <div class="exec-form-field">
+    <label for="inq-message">Message *</label>
+    <textarea id="inq-message" name="message" rows="4" required placeholder="Share a brief summary of your project, event date, or question..."></textarea>
+  </div>
+  <div class="exec-form-actions">
+    <button type="submit" class="btn btn-primary exec-submit-btn">Send Inquiry</button>
+    <span id="inq-status" class="exec-form-status" aria-live="polite"></span>
+  </div>
+</form>
+
+<script>
+function handleInquirySubmit(e) {
+  e.preventDefault();
+  var form = e.target;
+  var to = form.getAttribute('data-email');
+  var name = document.getElementById('inq-name').value.trim();
+  var email = document.getElementById('inq-email').value.trim();
+  var org = document.getElementById('inq-org').value.trim();
+  var type = document.getElementById('inq-type').value;
+  var msg = document.getElementById('inq-message').value.trim();
+
+  var subject = encodeURIComponent('[' + type + '] Inquiry from ' + name + (org ? ' (' + org + ')' : ''));
+  var body = encodeURIComponent(
+    'Name: ' + name + '\n' +
+    'Email: ' + email + '\n' +
+    (org ? 'Organization: ' + org + '\n' : '') +
+    'Inquiry Type: ' + type + '\n\n' +
+    msg
+  );
+  window.location.href = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
+  var status = document.getElementById('inq-status');
+  status.textContent = 'Opening your email app with your inquiry pre-filled…';
+  return false;
+}
+</script>
