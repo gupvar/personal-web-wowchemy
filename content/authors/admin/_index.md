@@ -50,7 +50,7 @@ I partner with supply chain leaders, freight operators, and global enterprises a
 
 My industry engagements span **live-client consulting** (including **SAIA LTL Freight**, **Syfan Logistics**, **Truck-Lite**, **Hurix Digital**, and **Eriez Magnetics**), **executive facilitation for 43 Fortune 500 leaders** at the **2026 SCLA Executive Business Forum**, and **international expert invitations** from the **Government of Panama** (*International Symposium on Country Brand, Sustainability & Nearshoring*) and the **Port of Miami** (*Western Hemisphere Nearshoring Symposium*), alongside commentary in ***Global Finance*** and ***Container Management***.
 
-At the **University of North Georgia** (Mike Cottrell College of Business), I serve as a tenured **Associate Professor of Logistics & Supply Chain Management**, lead the **Syfan Logistics Lab**, founded and chair a **20+ organization Industry Advisory Board**, and publish in ***Harvard Business Review*** (Sept–Oct 2026), ***Transportation Research Part E***, ***IISE Transactions***, ***Omega***, ***Production & Operations Management***, and **Ivey Publishing**.
+At the **University of North Georgia** (Mike Cottrell College of Business), I serve as a tenured **Associate Professor of Logistics & Supply Chain Management**, lead the **Syfan Logistics Lab**, founded and chair a **20+ organization Industry Advisory Board**, and publish in ***Harvard Business Review*** (Sept–Oct 2026), ***Transportation Research Part E***, ***Omega***, ***Production & Operations Management***, ***European Journal of Operational Research***, and **Ivey Publishing**.
 
 <div class="exec-stats-grid">
   <div class="exec-stat-card">

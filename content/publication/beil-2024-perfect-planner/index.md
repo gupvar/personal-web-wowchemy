@@ -8,9 +8,9 @@ authors:
 date: '2024-08-01'
 publishDate: '2024-08-01T00:00:00Z'
 publication_types:
-  - '2'
-publication: '*IISE Transactions*, 56(8), 856–869'
-publication_short: '*IISE Transactions* (ABDC A · IISE Award Winner)'
+  - '1'
+publication: '*IISE Annual Conference & Expo Proceedings* (Operational Excellence Division Best Practice Award, 2nd Prize)'
+publication_short: '*IISE Annual Conference* (Award Winner)'
 abstract: 'Presents Perfect Planner, an automated material planning and procurement framework recognized with the 2024 IISE Operational Excellence Division Best Practice Award (2nd Prize).'
 summary: '**Executive Takeaway:** Automating material planning and buying decisions cuts manual firefighting, improves fill rates, and frees procurement teams for strategic supplier work.'
 tags:

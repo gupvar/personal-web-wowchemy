@@ -48,7 +48,7 @@ item:
     organization_url: 'https://www.iise.org/'
     date_start: '2024-05-01'
     date_end: ''
-    description: 'Honored for *"Reinventing Material Planning & Buying with Perfect Planner"* published in *IISE Transactions* (ABDC A).'
+    description: 'Honored for *"Reinventing Material Planning & Buying with Perfect Planner"* presented at the *IISE Annual Conference & Expo*.'
 
   - title: 'NSA Cybersecurity & AI Research Grants ($25,500+)'
     organization: 'National Security Agency & CustomGPT.ai'
