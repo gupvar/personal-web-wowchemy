@@ -1,6 +1,6 @@
 ---
 widget: pages
-active: true
+active: false
 headless: true
 weight: 70
 title: 'Speaking & Media'

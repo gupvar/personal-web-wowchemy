@@ -1,5 +1,6 @@
 ---
 widget: pages
+active: false
 headless: false
 weight: 50
 title: Recent Industry Insights

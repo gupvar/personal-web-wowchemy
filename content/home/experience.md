@@ -1,5 +1,6 @@
 ---
 widget: experience
+active: false
 headless: true
 weight: 30
 title: Experience

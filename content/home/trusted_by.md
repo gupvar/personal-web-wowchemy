@@ -1,5 +1,6 @@
 ---
 widget: blank
+active: false
 headless: true
 weight: 28
 title: Selected Organizations & Media Engaged

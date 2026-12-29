@@ -1,5 +1,6 @@
 ---
 widget: pages
+active: false
 headless: true
 weight: 60
 title: Recent Publications

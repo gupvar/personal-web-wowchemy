@@ -1,6 +1,6 @@
 ---
 widget: accomplishments
-active: true
+active: false
 headless: true
 weight: 45
 title: Awards, Grants & Certifications
