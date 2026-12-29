@@ -591,3 +591,146 @@ a.exec-stat-link:hover {
   justify-content: center;
   margin-top: 1.75rem;
 }
+
+// ============================================================================
+// Mobile Simplification (<= 767px) — compact, scannable, thumb-friendly
+// ============================================================================
+@media (max-width: 767.98px) {
+  // Tighter section rhythm (cuts scroll length dramatically)
+  .home-section {
+    padding: 36px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .section-heading h1 {
+    font-size: 1.65rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .section-heading p {
+    font-size: 0.92rem;
+  }
+
+  // Compact hero avatar & bio
+  .avatar {
+    width: 140px !important;
+    height: 140px !important;
+    border-width: 3px;
+  }
+
+  .portrait-title h2 {
+    font-size: 1.6rem !important;
+    margin-top: 0.75rem;
+  }
+
+  .portrait-title h3 {
+    font-size: 0.92rem !important;
+    line-height: 1.35;
+  }
+
+  // Hide long interests list on mobile hero so key CTAs & stats sit above the fold
+  #profile + .col-12 .ul-interests,
+  .col-lg-8 .row .col-md-5 {
+    margin-top: 0.75rem;
+  }
+
+  // 2x2 compact metrics strip instead of 4 stacked cards
+  .exec-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.55rem;
+    margin-top: 1rem;
+  }
+
+  .exec-stat-card {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .exec-stat-value {
+    font-size: 0.95rem;
+    white-space: normal;
+  }
+
+  .exec-stat-label {
+    font-size: 0.72rem;
+  }
+
+  // Compact executive cards & tighter inner spacing
+  .exec-pillars-grid,
+  .exec-keynotes-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .exec-pillar-card,
+  .exec-keynote-card {
+    padding: 1.1rem;
+  }
+
+  .exec-pillar-card ul {
+    font-size: 0.84rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .exec-pillar-card h3,
+  .exec-keynote-card h3 {
+    font-size: 1.05rem;
+  }
+
+  // Clean horizontal-scroll/compact filter pills
+  .project-toolbar .btn {
+    padding: 0.32rem 0.75rem;
+    font-size: 0.78rem;
+    margin-bottom: 0.35rem;
+  }
+
+  // Compact stream / media / publication items
+  .media.stream-item {
+    padding: 0.85rem 0.95rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .pub-list-item {
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+
+  // Hide decorative card thumbnails inside mobile stream items to reduce clutter
+  .media.stream-item .ml-3 {
+    display: none;
+  }
+
+  // Full-width thumb-friendly inquiry form & CTAs
+  .exec-inquiry-form {
+    padding: 1rem;
+  }
+
+  .exec-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .exec-form-actions .exec-submit-btn,
+  .exec-keynote-cta .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .exec-keynote-cta {
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 1.25rem;
+  }
+
+  // Compact social icons
+  ul.network-icon li a {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+
+  ul.network-icon li a .big-icon {
+    font-size: 1.02rem !important;
+  }
+}
