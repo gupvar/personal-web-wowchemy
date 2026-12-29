@@ -36,4 +36,4 @@ design:
   columns: '2'
 ---
 
-{{< inquiry_form email="dr.varun.gupta@outlook.com" >}}
+{{< inquiry_form >}}

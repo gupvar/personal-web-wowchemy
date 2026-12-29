@@ -1,5 +1,9 @@
-{{- $email := .Get "email" | default "dr.varun.gupta@outlook.com" -}}
-<form id="inquiry-form" class="exec-inquiry-form" data-email="{{ $email }}" onsubmit="return handleInquirySubmit(event);">
+<form id="inquiry-form" class="exec-inquiry-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="return handleInquirySubmit(event);">
+  <input type="hidden" name="access_key" value="ab348bb3-7e62-4d5e-9e73-f59b951cb82b" />
+  <input type="hidden" name="from_name" value="varungupta.us Inquiry Form" />
+  <input type="hidden" name="subject" id="inq-subject" value="New Inquiry — varungupta.us" />
+  <input type="checkbox" name="botcheck" class="d-none" style="display:none;" tabindex="-1" autocomplete="off" />
+
   <div class="exec-form-row">
     <div class="exec-form-field">
       <label for="inq-name">Name *</label>
@@ -17,7 +21,7 @@
     </div>
     <div class="exec-form-field">
       <label for="inq-type">Inquiry Type *</label>
-      <select id="inq-type" name="type" required>
+      <select id="inq-type" name="inquiry_type" required>
         <option value="Industry Consulting / Advisory">Industry Consulting / Advisory</option>
         <option value="Keynote Speaking / Executive Workshop">Keynote Speaking / Executive Workshop</option>
         <option value="Media / Press Commentary">Media / Press Commentary</option>
@@ -31,33 +35,52 @@
     <textarea id="inq-message" name="message" rows="4" required placeholder="Share a brief summary of your project, event date, or question..."></textarea>
   </div>
   <div class="exec-form-actions">
-    <button type="submit" class="btn btn-primary exec-submit-btn">Send Inquiry</button>
+    <button type="submit" id="inq-btn" class="btn btn-primary exec-submit-btn">Send Inquiry</button>
     <span id="inq-status" class="exec-form-status" aria-live="polite"></span>
   </div>
 </form>
 
 <script>
-function handleInquirySubmit(e) {
+async function handleInquirySubmit(e) {
   e.preventDefault();
   var form = e.target;
-  var to = form.getAttribute('data-email');
+  var btn = document.getElementById('inq-btn');
+  var status = document.getElementById('inq-status');
   var name = document.getElementById('inq-name').value.trim();
-  var email = document.getElementById('inq-email').value.trim();
   var org = document.getElementById('inq-org').value.trim();
   var type = document.getElementById('inq-type').value;
-  var msg = document.getElementById('inq-message').value.trim();
 
-  var subject = encodeURIComponent('[' + type + '] Inquiry from ' + name + (org ? ' (' + org + ')' : ''));
-  var body = encodeURIComponent(
-    'Name: ' + name + '\n' +
-    'Email: ' + email + '\n' +
-    (org ? 'Organization: ' + org + '\n' : '') +
-    'Inquiry Type: ' + type + '\n\n' +
-    msg
-  );
-  window.location.href = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
-  var status = document.getElementById('inq-status');
-  status.textContent = 'Opening your email app with your inquiry pre-filled…';
+  document.getElementById('inq-subject').value =
+    '[' + type + '] Inquiry from ' + name + (org ? ' (' + org + ')' : '') + ' — varungupta.us';
+
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  status.textContent = '';
+  status.style.color = '';
+
+  try {
+    var formData = new FormData(form);
+    var res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: formData
+    });
+    var data = await res.json();
+    if (res.ok && data.success) {
+      status.style.color = '#16a34a';
+      status.textContent = '✓ Thanks! Your inquiry has been sent.';
+      form.reset();
+    } else {
+      status.style.color = '#dc2626';
+      status.textContent = data.message || 'Could not send inquiry. Please email dr.varun.gupta@outlook.com directly.';
+    }
+  } catch (err) {
+    status.style.color = '#dc2626';
+    status.textContent = 'Network error. Please try again or email dr.varun.gupta@outlook.com directly.';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Send Inquiry';
+  }
   return false;
 }
 </script>
