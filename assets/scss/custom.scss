@@ -786,3 +786,175 @@ a.exec-stat-link:hover {
   border-color: #38bdf8;
   color: #38bdf8;
 }
+
+// Streamlined, expandable Experience cards with logos
+.exp-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 0.85rem;
+  margin-top: 1.15rem;
+}
+
+.exp-compact-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.exp-compact-card:hover,
+.exp-compact-card[open] {
+  border-color: #0f4c81;
+  box-shadow: 0 8px 20px rgba(15, 76, 129, 0.08);
+}
+
+.dark .exp-compact-card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.dark .exp-compact-card:hover,
+.dark .exp-compact-card[open] {
+  border-color: #38bdf8;
+}
+
+.exp-compact-card summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.exp-compact-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.exp-logo-box {
+  flex: 0 0 54px;
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.exp-logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.exp-logo-monogram {
+  background: rgba(15, 76, 129, 0.09);
+  border-color: rgba(15, 76, 129, 0.2);
+  color: #0f4c81;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.dark .exp-logo-monogram {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.3);
+  color: #38bdf8;
+}
+
+.exp-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.exp-role {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.dark .exp-role {
+  color: #f8fafc;
+}
+
+.exp-org {
+  font-size: 0.82rem;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.dark .exp-org {
+  color: #cbd5e1;
+}
+
+.exp-date {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.dark .exp-date {
+  color: #94a3b8;
+}
+
+.exp-chevron {
+  font-size: 0.9rem;
+  color: #64748b;
+  transition: transform 0.2s ease;
+  padding-left: 0.25rem;
+}
+
+.exp-compact-card[open] .exp-chevron {
+  transform: rotate(180deg);
+  color: #0f4c81;
+}
+
+.dark .exp-compact-card[open] .exp-chevron {
+  color: #38bdf8;
+}
+
+.exp-details {
+  padding: 0 1rem 0.95rem 1rem;
+  border-top: 1px dashed #e2e8f0;
+  font-size: 0.86rem;
+  color: #334155;
+}
+
+.dark .exp-details {
+  border-top-color: #1f2937;
+  color: #cbd5e1;
+}
+
+.exp-details ul {
+  margin: 0.65rem 0 0 0;
+  padding-left: 1.15rem;
+}
+
+.exp-details li {
+  margin-bottom: 0.3rem;
+}
+
+@media (max-width: 767.98px) {
+  .exp-compact-grid {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .exp-compact-card summary {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .exp-logo-box {
+    flex: 0 0 46px;
+    width: 46px;
+    height: 46px;
+  }
+}
