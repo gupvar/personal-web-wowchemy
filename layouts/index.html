@@ -810,10 +810,10 @@
           <button class="pillar" data-modal="pillar-consulting">
             <div>
               <span class="mono">01 · Advisory</span>
-              <h3>Consulting &amp; Advisory</h3>
-              <p>Focused engagements on network resilience, nearshoring, subscription pricing audits, and practical AI workflows.</p>
+              <h3>Fixed-Scope Offers</h3>
+              <p>Subscription &amp; pricing audits, AI workflow pilot sprints for freight teams, and expert witness consulting.</p>
             </div>
-            <span class="pillar-more">Explore scope →</span>
+            <span class="pillar-more">Explore offers →</span>
           </button>
           <button class="pillar" data-modal="pillar-keynotes">
             <div>
@@ -1082,8 +1082,10 @@
             <div>
               <label for="f-type">Inquiry Type</label>
               <select id="f-type" name="inquiry_type">
-                <option>Industry Consulting / Advisory</option>
-                <option>Keynote Speaking / Workshop</option>
+                <option>2-Week Subscription &amp; Pricing Audit</option>
+                <option>4-Week AI Workflow &amp; Pilot Sprint</option>
+                <option>Expert Witness / Litigation Consulting</option>
+                <option>Keynote Speaking / Half-Day Workshop</option>
                 <option>Media / Press Commentary</option>
                 <option>Board / Advisory Role</option>
                 <option>Research Collaboration</option>
@@ -1132,16 +1134,15 @@
     // Data
     const PILLARS = {
       'pillar-consulting': {
-        eyebrow: '01 · Advisory & Consulting',
-        title: 'Consulting & Executive Advisory',
-        html: `<p>Focused, high-leverage engagements helping executive teams solve operational, pricing, and technology decisions with rigor.</p>
+        eyebrow: '01 · Named, Fixed-Scope Offers',
+        title: 'Advisory & Consulting Offers',
+        html: `<p>Clear, outcome-focused engagements built for executives, operators, and legal teams — no open-ended retainers required.</p>
                <ul>
-                 <li>Supply chain risk, dual-sourcing &amp; nearshoring strategy</li>
-                 <li>Pricing architecture &amp; subscription business model audits</li>
-                 <li>Freight, inventory &amp; distribution network optimization</li>
-                 <li>Practical AI workflows for logistics &amp; procurement teams</li>
+                 <li><strong>2-Week Subscription &amp; Pricing Audit</strong> — Diagnose tier pricing, willingness-to-pay, churn, and cannibalization using frameworks from <em>Harvard Business Review (2026)</em> and <em>Porsche Drive</em>.</li>
+                 <li><strong>4-Week AI Workflow &amp; Pilot Sprint</strong> — Identify your top 3 high-ROI AI opportunities (freight quoting, exception triage, material planning, SOPs) and ship a working human-in-the-loop pilot.</li>
+                 <li><strong>Expert Witness &amp; Litigation Consulting</strong> — Independent expert reports and testimony on supply chain disruptions, <em>force majeure</em>, freight/revenue-sharing contracts, and pricing disputes.</li>
                </ul>
-               <p style="margin-top:1.25rem;"><a href="#contact" class="btn btn-primary" onclick="closeModal()">Discuss a Project →</a></p>`
+               <p style="margin-top:1.25rem;"><a href="#contact" class="btn btn-primary" onclick="closeModal()">Request Scope &amp; Availability →</a></p>`
       },
       'pillar-keynotes': {
         eyebrow: '02 · Speaking & Facilitation',
