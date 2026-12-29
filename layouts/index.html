@@ -7,57 +7,93 @@
   <meta name="description" content="Supply chain consultant, executive advisor, keynote speaker, and tenured Associate Professor at the University of North Georgia." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
   <style>
     /* ================================================================
-       Editorial Executive Design System (No Wowchemy, No Bootstrap)
+       WCAG 2.1 AA/AAA Accessible Editorial Executive Design System
        ================================================================ */
     :root {
-      --bg: #fcfcfa;
+      --bg: #ffffff;
       --surface: #ffffff;
-      --surface-alt: #f5f4f0;
-      --ink: #141413;
-      --ink-soft: #44403c;
-      --muted: #78716c;
-      --line: #e6e4dd;
-      --line-strong: #d4d0c5;
-      --accent: #0f3d5e;
-      --accent-soft: rgba(15, 61, 94, 0.08);
+      --surface-alt: #f4f4f5;
+      --ink: #111827;
+      --ink-soft: #27272a;
+      --muted: #52525b;
+      --line: #d4d4d8;
+      --line-strong: #a1a1aa;
+      --accent: #0b3a60;
+      --accent-soft: rgba(11, 58, 96, 0.09);
       --accent-ink: #ffffff;
-      --serif: 'Newsreader', Georgia, serif;
-      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --mono: 'IBM Plex Mono', ui-monospace, monospace;
+      --serif: 'Source Serif 4', Georgia, serif;
+      --sans: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+      --mono: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
       --max: 1120px;
       --radius: 10px;
-      --shadow: 0 12px 36px rgba(20, 20, 19, 0.07);
+      --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
     }
 
     [data-theme="dark"] {
-      --bg: #0f1115;
-      --surface: #161920;
-      --surface-alt: #1c2029;
-      --ink: #f4f3ef;
-      --ink-soft: #c7c4bc;
-      --muted: #8b8f99;
-      --line: #272b36;
-      --line-strong: #393f4f;
-      --accent: #6cb4ee;
-      --accent-soft: rgba(108, 180, 238, 0.12);
+      --bg: #0e1116;
+      --surface: #161b22;
+      --surface-alt: #1f2631;
+      --ink: #f8fafc;
+      --ink-soft: #e4e4e7;
+      --muted: #b4b8c2;
+      --line: #30363d;
+      --line-strong: #4b5563;
+      --accent: #7cc4fa;
+      --accent-soft: rgba(124, 196, 250, 0.14);
       --accent-ink: #0b1117;
-      --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; font-size: 17px; }
     body {
       margin: 0;
       font-family: var(--sans);
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.65;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
       transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    /* Skip to main content (keyboard accessibility) */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: 0.75rem 1.25rem;
+      font-weight: 700;
+      z-index: 200;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus {
+      left: 0;
+    }
+
+    /* Clear keyboard focus rings everywhere */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
     }
 
     a { color: inherit; text-decoration: none; }
@@ -69,9 +105,10 @@
     }
 
     .mono {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
+      font-family: var(--sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: var(--muted);
     }
@@ -565,11 +602,11 @@
 
     label {
       display: block;
-      font-family: var(--mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--ink-soft);
       margin-bottom: 0.35rem;
     }
 
@@ -693,12 +730,13 @@
   </style>
 </head>
 <body>
+  <a href="#top" class="skip-link">Skip to main content</a>
 
   <!-- Header -->
   <header>
     <div class="container nav">
       <a href="#top" class="brand">Varun Gupta<span>, Ph.D.</span></a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="#advisory">Advisory</a>
         <a href="#courses">Courses</a>
         <a href="#work">Work &amp; Research</a>
@@ -1206,15 +1244,21 @@
       });
     });
 
-    // Modal logic
+    // Modal logic (with focus return for keyboard accessibility)
     const backdrop = document.getElementById('modalBackdrop');
+    let lastFocused = null;
     function openModal(eyebrow, title, html) {
+      lastFocused = document.activeElement;
       document.getElementById('modalEyebrow').textContent = eyebrow;
       document.getElementById('modalTitle').textContent = title;
       document.getElementById('modalBody').innerHTML = html;
       backdrop.classList.add('open');
+      document.getElementById('modalClose').focus();
     }
-    function closeModal() { backdrop.classList.remove('open'); }
+    function closeModal() {
+      backdrop.classList.remove('open');
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    }
     document.getElementById('modalClose').onclick = closeModal;
     backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
