@@ -1,0 +1,8 @@
+{{- $s := site.Data.scholar -}}
+{{- $citations := $s.citations | default 870 -}}
+{{- $h := $s.h_index | default 12 -}}
+{{- $url := $s.scholar_url | default "https://scholar.google.com/citations?user=LWvSetIAAAAJ&hl=en" -}}
+<a href="{{ $url }}" target="_blank" rel="noopener" class="exec-stat-card exec-stat-link" title="Synced via OpenAlex (updated {{ $s.updated_at }}) — click for live Google Scholar profile">
+  <div class="exec-stat-value">{{ $citations }}+ Citations</div>
+  <div class="exec-stat-label">h-index {{ $h }} · Google Scholar ↗</div>
+</a>

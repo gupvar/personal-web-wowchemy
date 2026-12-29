@@ -1,0 +1,33 @@
+# Theme metadata
+name = "Modern Executive"
+
+[light]
+  # Primary (deep executive navy/indigo)
+  primary = "#0f4c81"
+
+  # Menu
+  menu_primary = "#ffffff"
+  menu_text = "#1e293b"
+  menu_text_active = "#0f4c81"
+  menu_title = "#0f172a"
+
+  # Home sections
+  home_section_odd = "#ffffff"
+  home_section_even = "#f8fafc"
+
+[dark]
+  # Primary
+  primary = "#38bdf8"
+
+  link = "#38bdf8"
+  link_hover = "#7dd3fc"
+
+  # Menu
+  menu_primary = "#0f172a"
+  menu_text = "#e2e8f0"
+  menu_text_active = "#38bdf8"
+  menu_title = "#f8fafc"
+
+  background = "#0b1120"
+  home_section_odd = "#0b1120"
+  home_section_even = "#111827"

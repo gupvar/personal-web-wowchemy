@@ -2,9 +2,9 @@
 widget: featured
 widget_id: Sample Research
 headless: true
-weight: 80
-title: Featured Publications
-subtitle: ""
+weight: 65
+title: Featured Research & Case Studies
+subtitle: 'Selected work with high managerial and industry impact'
 active: true
 content:
   page_type: publication
@@ -17,4 +17,5 @@ content:
   order: desc
 design:
   view: 3
+  columns: '2'
 ---

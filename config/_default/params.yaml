@@ -6,10 +6,10 @@
 # Appearance
 
 appearance:
-  theme_day: minimal
-  theme_night: minimal
-  font: minimal
-  font_size: L
+  theme_day: modern_executive
+  theme_night: modern_executive
+  font: modern_sans
+  font_size: M
 
 # SEO
 
@@ -17,8 +17,8 @@ marketing:
   seo:
     site_type: Person
     local_business_type: ''
-    org_name: ''
-    description: 'A professional resume website for Varun Gupta.'
+    org_name: 'University of North Georgia — Mike Cottrell College of Business'
+    description: 'Dr. Varun Gupta — Supply chain optimization, pricing analytics, AI in logistics, executive facilitation, and industry consulting.'
   analytics:
     google_analytics: ''
   verification:
@@ -30,7 +30,7 @@ marketing:
 header:
   navbar:
     enable: true
-    align: l
+    align: r
     show_logo: true
     show_language: false
     show_day_night: true
@@ -39,9 +39,9 @@ header:
 
 footer:
   copyright:
-    notice: '© Varun Gupta.'
+    notice: '© {year} Varun Gupta, Ph.D. · Supply Chain, Pricing & AI Strategy'
     license:
-      enable: true
+      enable: false
       allow_derivatives: false
       share_alike: false
       allow_commercial: false
@@ -68,7 +68,7 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/<username>/<repository>'
+    url: 'https://github.com/gupvar/personal-web-wowchemy'
     content_dir: content
     branch: master
   avatar:

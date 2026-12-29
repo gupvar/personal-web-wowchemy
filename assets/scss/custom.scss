@@ -1,0 +1,286 @@
+// Modern Executive Polish — keeps full Wowchemy layout & structure
+
+// Smooth scrolling & refined typography
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #1e293b;
+}
+
+.dark body {
+  color: #e2e8f0;
+}
+
+// Glassmorphic subtle navbar
+.navbar {
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+}
+
+.dark .navbar {
+  background-color: rgba(15, 23, 42, 0.88) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.navbar-brand {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+// Refined section spacing & headings
+.home-section {
+  padding: 64px 0;
+}
+
+.section-heading h1 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+}
+
+.dark .section-heading h1 {
+  color: #f8fafc;
+}
+
+.section-heading p {
+  color: #475569;
+  font-size: 1.02rem;
+}
+
+.dark .section-heading p {
+  color: #94a3b8;
+}
+
+// Crisp avatar ring
+.avatar {
+  border: 4px solid #ffffff;
+  box-shadow: 0 12px 32px rgba(15, 76, 129, 0.16);
+}
+
+.dark .avatar {
+  border-color: #1e293b;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+// Executive cards (experience, accomplishments, media, featured)
+.card,
+.experience .card,
+.wg-accomplishments .card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover,
+.experience .card:hover,
+.wg-accomplishments .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  border-color: #cbd5e1;
+}
+
+.dark .card,
+.dark .experience .card,
+.dark .wg-accomplishments .card {
+  background-color: #111827;
+  border-color: #1f2937;
+}
+
+.dark .card:hover,
+.dark .experience .card:hover,
+.dark .wg-accomplishments .card:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+// Clean pill-style filter buttons (Industry Projects)
+.project-toolbar .btn {
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.4rem 1rem;
+  margin-right: 0.35rem;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  background-color: #ffffff;
+  transition: all 0.15s ease;
+}
+
+.project-toolbar .btn.active,
+.project-toolbar .btn:hover {
+  background-color: #0f4c81;
+  border-color: #0f4c81;
+  color: #ffffff;
+}
+
+.dark .project-toolbar .btn {
+  background-color: #111827 !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+.dark .project-toolbar .btn.active,
+.dark .project-toolbar .btn:hover,
+.dark .project-toolbar .btn:focus {
+  background-color: #38bdf8 !important;
+  border-color: #38bdf8 !important;
+  color: #0f172a !important;
+}
+
+// Dark-mode callout / alert box polish
+.dark .alert-note,
+.dark div.alert-note {
+  background-color: rgba(56, 189, 248, 0.1) !important;
+  border-color: #38bdf8 !important;
+  color: #e2e8f0 !important;
+}
+
+.dark .alert-note a {
+  color: #7dd3fc !important;
+}
+
+// Subtle polish for buttons & links
+.btn-outline-primary {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+// Network icon badges in hero
+ul.network-icon li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 9999px;
+  background: #f1f5f9;
+  font-size: 1.05rem;
+  transition: background-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+ul.network-icon li a .big-icon {
+  font-size: 1.15rem !important;
+  line-height: 1;
+}
+
+ul.network-icon li a:hover {
+  background: #0f4c81;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.dark ul.network-icon li a {
+  background: #1e293b;
+}
+
+.dark ul.network-icon li a:hover {
+  background: #38bdf8;
+  color: #0f172a !important;
+}
+
+// Cleaner media/compact stream thumbnails
+.media.stream-item {
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 0.9rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.media.stream-item:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+  transform: translateY(-1px);
+}
+
+.dark .media.stream-item {
+  background-color: #111827;
+  border-color: #1f2937;
+}
+
+.dark .media.stream-item:hover {
+  border-color: #38bdf8;
+}
+
+// Subtle executive highlights bar inside About section
+.exec-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.exec-stat-card {
+  padding: 0.85rem 0.95rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.dark .exec-stat-card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.exec-stat-value {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #0f4c81;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.dark .exec-stat-value {
+  color: #38bdf8;
+}
+
+.exec-stat-label {
+  font-size: 0.78rem;
+  color: #475569;
+  margin-top: 0.2rem;
+  line-height: 1.3;
+}
+
+.dark .exec-stat-label {
+  color: #94a3b8;
+}
+
+a.exec-stat-link {
+  display: block;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.exec-stat-link:hover {
+  transform: translateY(-2px);
+  border-color: #0f4c81;
+  box-shadow: 0 8px 20px rgba(15, 76, 129, 0.12);
+}
+
+.dark a.exec-stat-link:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+// Slightly tighter footer
+.site-footer {
+  border-top: 1px solid #e2e8f0;
+  padding: 2rem 0;
+}
+
+.dark .site-footer {
+  border-top-color: #1f2937;
+}
